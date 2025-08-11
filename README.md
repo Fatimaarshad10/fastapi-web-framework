@@ -17,4 +17,4 @@
 ### Day 03 - Resume Parse with docker | Open Api
 
 **Hugging face**  
-- [Resume Parse with LLM | Hugging Face Api](https://huggingface.co/)   
+- [Resume Parse with LLM | Hugging Face Api](https://huggingface.co/)  Failed to implement 

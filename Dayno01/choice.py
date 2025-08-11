@@ -50,9 +50,9 @@ async def create_question(question : QuestionBase , db : db_dependency):
     db_questions = models.Questions(
         question_text = question.question_text
         )
-    db.add(db_questions)
-    db.commit()
-    db.refresh(db_questions)
+    db.add(db_questions) #add
+    db.commit() #save
+    db.refresh(db_questions) #reload new object id
     for choice in question.choices:
         db_choice = models.Choices(
             choice_text = choice.choice_text ,
